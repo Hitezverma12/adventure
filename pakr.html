@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Park Challenge</title>
+    <!-- Include Bootstrap CSS via CDN -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    
+    <!-- Custom CSS for colors, spacing, and readability -->
+    <style>
+        body {
+            background-color: #f4f7f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+        .main-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .park-quote {
+            border-left: 5px solid #ff4a5a;
+            background-color: #ffeef0;
+            padding: 15px;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+        pre {
+            background-color: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container main-container">
+        <!-- 1. Text Center Alignment & 2. Bootstrap Display Heading -->
+        <header class="text-center my-4">
+            <h1 class="display-3 text-primary fw-bold">Adventure Park</h1>
+            <!-- 3. Small Supporting Text Inside Heading -->
+            <h3 class="text-secondary">Thrills & Chills <small class="text-muted">for the whole family</small></h3>
+        </header>
+
+        <hr>
+
+        <!-- 4. Highlight Important Text Using <mark> -->
+        <p class="lead">
+            Welcome to the ultimate thrill zone! Please note that <mark class="fw-bold">safety harnesses are strictly mandatory</mark> for all high-rope courses.
+        </p>
+
+        <!-- 5. Abbreviation Tag (<abbr>) with Title Attribute -->
+        <p>
+            Our park operating hours and regulations comply fully with the standard <abbr title="Australian Eastern Standard Time">AEST</abbr> schedule.
+        </p>
+
+        <!-- 6. Description List (<dl>, <dt>, <dd>) -->
+        <section class="my-4">
+            <h4 class="text-success">Main Attractions</h4>
+            <dl class="row mt-3">
+                <dt class="col-sm-4">The Goliath Coaster</dt>
+                <dd class="col-sm-8">A towering steel hypercoaster featuring a 150-foot vertical drop.</dd>
+
+                <dt class="col-sm-4">Splash Mountain Basin</dt>
+                <dd class="col-sm-8">A winding log flume ride that guarantees you will get completely soaked.</dd>
+
+                <dt class="col-sm-4">Canopy Zip-Line</dt>
+                <dd class="col-sm-8">Fly through the forest treetops safely secured at 40 miles per hour.</dd>
+            </dl>
+        </section>
+
+        <!-- 7. Motivational Quote Using <blockquote> -->
+        <section class="my-4">
+            <blockquote class="park-quote blockquote">
+                <p class="mb-2">"Life is either a daring adventure or nothing at all."</p>
+                <footer class="blockquote-footer text-end">Helen Keller</footer>
+            </blockquote>
+        </section>
+
+        <!-- 8. Command-style text using <code> -->
+        <section class="my-4">
+            <h4>Developer Note</h4>
+            <p>To apply a quick promotional coupon code on checkout, system administrators can run the <code>applyDiscount("ADVENTURE25")</code> function in the console terminal.</p>
+        </section>
+
+        <!-- 9. Preformatted Text (<pre>) to Preserve Spacing & Line Breaks -->
+        <section class="my-4">
+            <h4>Daily Park Maintenance Log Checklist</h4>
+            <pre>
+Date: Daily Check
+Status: [PASS] Tracks Inspected
+Status: [PASS] Brakes Tested
+Status: [PASS] Harnesses Verified
+            </pre>
+        </section>
+    </div>
+
+</body>
+</html>
